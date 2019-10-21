@@ -1,0 +1,1 @@
+All Ambisafe EToken documentation moved to https://gitlab.ambisafe.io/solidity/docs/etoken/wikis/home
